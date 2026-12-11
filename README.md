@@ -1,5 +1,7 @@
 # 📉 Customer Churn Intelligence
 
+🔗 Live app: https://customer-churn-mohamed-emad.streamlit.app
+
 End-to-end machine learning project that predicts which telco customers are about to leave,
 explains why, and suggests retention actions, delivered as an interactive Streamlit dashboard.
 
@@ -37,4 +39,5 @@ streamlit run app.py
 - `app.py`: Streamlit dashboard
 - `churn_model.pkl`, `model_report.json`: trained model and evaluation report
 
+🔗 Live app: https://customer-churn-mohamed-emad.streamlit.app
 Dataset: IBM Telco Customer Churn.
