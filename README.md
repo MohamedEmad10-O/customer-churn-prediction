@@ -40,4 +40,5 @@ streamlit run app.py
 - `churn_model.pkl`, `model_report.json`: trained model and evaluation report
 
 🔗 Live app: https://customer-churn-mohamed-emad.streamlit.app
+
 Dataset: IBM Telco Customer Churn.
